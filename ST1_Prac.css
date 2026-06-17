@@ -1,0 +1,74 @@
+body {
+    font-family: 'Arial';
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100px;
+}
+
+.container {
+    background: whitesmoke;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px darkslategray;
+    width: 100%;
+    max-width: 400px;
+}
+
+h2 {
+    text-align: center;
+    color: lightseagreen;
+    margin-bottom: 15px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid pink;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.Subject {
+    margin-bottom: 12px;
+}
+
+label {
+    display: block;
+    font-size: small;
+    font-weight: bold;
+    color: palevioletred;
+    margin-bottom: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: lawngreen;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    background-color: green;
+}
+
+.hidden {
+    display: none;
+}
+
+#Result {
+    margin-top: 20px;
+    text-align: center;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.pass-theme { background-color: whitesmoke; color: darkgreen}
+.fail-theme { background-color: pink; color: darkred; }

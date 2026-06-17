@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Student Result Calculator </title>
+        <link rel="stylesheet" href="ST1_Prac.css">
+    </head>
+    <body>
+        <div class = "container">
+            <h2> Student Result Calculator </h2>
+            <div class = "input">
+                <div class = "Subject">
+                    <label> Maths </label>
+                    <input type="number" class="marks" placeholder="0-100">
+                </div>
+
+                <div class = "Subject">
+                    <label> English </label>
+                    <input type="number" class="marks" placeholder="0-100">
+                </div>
+                
+                <div class = "Subject">
+                    <label> Hindi </label>
+                    <input type="number" class="marks" placeholder="0-100">
+                </div>
+                
+                <div class = "Subject">
+                    <label> Science </label>
+                    <input type="number" class="marks" placeholder="0-100">
+                </div>
+                
+                <div class = "Subject">
+                    <label> Social Science </label>
+                    <input type="number" class="marks" placeholder="0-100">
+                </div>
+
+                <button onclick = "generateResult()"> Calculate Result </button>
+            </div>
+
+            <div id="Result" class="hidden">
+                <hr>
+                <p>
+                    Total Marks: <span id="total">0</span>
+                </p>
+                <p>
+                    Percentage: <span id="percent">0</span>
+                </p>
+                <h3 id="grade">
+                    Grade: 
+                </h3>
+            </div>
+        </div>
+        <script src="ST1_Prac.js"></script>
+    </body>
+</html>
